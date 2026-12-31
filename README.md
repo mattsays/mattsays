@@ -1,5 +1,5 @@
 # Hi there 👋
-I am **Mattia Sicoli**, a computer engineering student at [Politecnico di Milano](https://www.polimi.it/) 🇮🇹 focused on **robotics** 🤖, **world models** 🧠, and self-hosting my declarative **homelab** 🏠.
+I am **Mattia Sicoli**, a double-degree computer engineering student at [Politecnico di Milano](https://www.polimi.it/) 🇮🇹 and [Xi'an Jiaotong University](https://en.xjtu.edu.cn/) 🇨🇳, focused on **robotics** 🤖, **world models** 🧠, and self-hosting my declarative **homelab** 🏠.
 
 ## [🤖 Sparkie](https://github.com/sparkiebot/sparkie)
 <a href="https://github.com/sparkiebot/sparkie"><img align="left" width="220" src="https://raw.githubusercontent.com/sparkiebot/sparkie/main/media/sparkie_01.png" alt="Sparkie"></a>
