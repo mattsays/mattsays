@@ -8,7 +8,7 @@ Sparkie is a robot intended to be used as a platform for learning and experiment
 
 <br clear="all"/>
 
-## [🏠 PucciaLabs (Homelab)](https://github.com/mattsays/homelab)
+## [🏠 PucciaLabs](https://github.com/mattsays/homelab)
 <a href="https://github.com/mattsays/homelab"><img align="right" width="220" src="https://raw.githubusercontent.com/mattsays/homelab/main/assets/puccia.png" alt="PucciaLabs"></a>
 
 My declarative Proxmox homelab managed as code with a single **Nix flake** (NixOS), **OpenTofu**, **Colmena**, and **sops-nix**. Every service lives in its own container declared in `topology.nix` — covering self-hosted essentials like Immich, Nextcloud, Vaultwarden, Kanidm, Caddy, Tailscale, RomM, and monitoring, with full documentation on the [GitHub Wiki](https://github.com/mattsays/homelab/wiki).
