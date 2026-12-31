@@ -8,14 +8,9 @@ Sparkie is a robot intended to be used as a platform for learning and experiment
 
 <br clear="all"/>
 
-## [🤖 transportino](https://github.com/Transportino/transportino) 
-<a href="https://mattsays.dev/transportino"><img align="right" width="180" height="180" margin-left="10px" src="https://raw.githubusercontent.com/Transportino/transportino/main/images/transportino_logo.png"></a>
+## [🏠 PucciaLabs (Homelab)](https://github.com/mattsays/homelab)
+<a href="https://github.com/mattsays/homelab"><img align="right" width="200" src="https://raw.githubusercontent.com/mattsays/homelab/main/assets/puccia.png" alt="PucciaLabs"></a>
 
-It's a [indoor robot](https://youtu.be/v6KLisnR39E) that can bring small objects from one room to another in your house. Transportino has been made entirely by me from its [embedded board](https://github.com/Transportino/transportino_board) ⚡ to its [mechanical aspects](https://github.com/Transportino/transportino/tree/main/mechanics) ⚙️.
+My declarative Proxmox homelab managed as code with a single **Nix flake** (NixOS), **OpenTofu**, **Colmena**, and **sops-nix**. Every service lives in its own container declared in `topology.nix` — covering self-hosted essentials like Immich, Nextcloud, Vaultwarden, Kanidm, Caddy, Tailscale, RomM, and monitoring, with full documentation on the [GitHub Wiki](https://github.com/mattsays/homelab/wiki).
 
 <br clear="all"/>
-
-## [🤖 ArduCar](https://github.com/mattsays/arducar) 
-<a href="https://mattsays.dev/arducar"><img align="left" width="180" height="180" overflow="hidden" src="https://raw.githubusercontent.com/mattsays/arducar/main/images/arducar_logo.png"></a>
-
-This is my first robot and it is essentially a semi-autonomous robot car which [follows a pre defined path](https://youtu.be/alQHWqDbTys) using the combination of two ir sensors.
